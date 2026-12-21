@@ -9,10 +9,18 @@
 <meta property="og:title" content="AI Prompt Playground — Free LLM Prompt Builder & Rubric Scorer | Abhishek Rana">
 <meta property="og:description" content="Build structured AI prompts and score them with an evaluation rubric. Free prompt-engineering tool by senior .NET freelancer Abhishek Rana.">
 <meta property="og:url" content="https://avi-dotnet.github.io/ai-prompt-playground/">
+<meta property="og:site_name" content="Abhishek Rana — Senior .NET Freelancer">
 <meta property="og:image" content="https://github.com/avi-dotnet.png">
+<meta property="og:image:alt" content="AI Prompt Playground by Abhishek Rana">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Prompt Playground | Abhishek Rana">
+<meta name="twitter:description" content="Build structured AI prompts and score them with an evaluation rubric. Free prompt-engineering tool by senior .NET freelancer Abhishek Rana.">
 <meta name="twitter:image" content="https://github.com/avi-dotnet.png">
+<meta name="twitter:image:alt" content="AI Prompt Playground by Abhishek Rana">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%234f8cff'/><text x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'>A</text></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"AI Prompt Playground","url":"https://avi-dotnet.github.io/ai-prompt-playground/","description":"Build structured AI prompts and score them with an evaluation rubric. Free prompt-engineering tool by senior .NET freelancer Abhishek Rana.","applicationCategory":"DeveloperApplication","operatingSystem":"Web","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Abhishek Rana","url":"https://avi-dotnet.github.io/"},"isPartOf":{"@type":"WebSite","name":"Abhishek Rana — Senior .NET Freelancer","url":"https://avi-dotnet.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Abhishek Rana — Senior .NET Freelancer","item":"https://avi-dotnet.github.io/"},{"@type":"ListItem","position":2,"name":"AI Prompt Playground","item":"https://avi-dotnet.github.io/ai-prompt-playground/"}]}]}
+</script>
 <style>
 :root{--bg:#0b1220;--card:#121c30;--text:#e8eefc;--muted:#9fb0d0;--accent:#4f8cff;--a2:#38d9a9}
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
@@ -27,11 +35,12 @@ textarea{min-height:90px;resize:vertical}
 .out{white-space:pre-wrap;background:#0d1729;border:1px solid #24365a;border-radius:9px;padding:12px;min-height:120px;font-size:.92rem}
 .score{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}.pill{background:#18263f;border:1px solid #24365a;border-radius:999px;padding:5px 12px;font-size:.85rem}
 .bar{height:8px;background:#18263f;border-radius:99px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--a2);width:0;transition:width .4s}
-footer{color:var(--muted);margin-top:30px;font-size:.88rem}footer a{color:var(--accent)}
+nav.crumbs{font-size:.88rem;color:var(--muted);margin-bottom:14px}nav.crumbs a{color:var(--a2);text-decoration:none}h2{font-size:1.05rem;margin-bottom:8px}footer{color:var(--muted);margin-top:30px;font-size:.88rem}footer a{color:var(--accent)}
 </style></head><body><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="https://avi-dotnet.github.io/">Abhishek Rana — Portfolio</a> / AI Prompt Playground</nav>
 <h1>🤖 AI Prompt Playground</h1><p class="sub">Build structured prompts and score them with an evaluation rubric — a hands-on demo of prompt engineering and LLM QA practice by <a href="https://avi-dotnet.github.io" style="color:var(--a2)">Abhishek Rana</a>.</p>
 <div class="grid">
-<div class="card"><h3>1 · Build your prompt</h3>
+<div class="card"><h2>1 · Build your prompt</h2>
 <label>Task type</label><select id="task"><option>Code generation</option><option>Code review</option><option>Bug diagnosis</option><option>Test case design</option><option>Documentation</option><option>Data analysis</option></select>
 <label>Role for the AI</label><input id="role" value="Senior .NET engineer">
 <label>Goal</label><textarea id="goal">Write an ASP.NET Core Web API endpoint that returns paginated products with filtering by category.</textarea>
@@ -41,10 +50,10 @@ Include input validation</textarea>
 <label>Output format</label><select id="fmt"><option>Code only</option><option>Code + brief explanation</option><option>Step-by-step plan, then code</option><option>Table</option></select>
 <button class="btn" onclick="build()">Build prompt</button>
 <button class="btn alt" onclick="copyP()">Copy</button></div>
-<div class="card"><h3>2 · Generated prompt</h3><div class="out" id="out">Your structured prompt will appear here…</div>
-<h3 style="margin-top:18px">3 · Rubric score</h3><div id="rubric"></div><div class="score" id="total"></div></div>
+<div class="card"><h2>2 · Generated prompt</h2><div class="out" id="out">Your structured prompt will appear here…</div>
+<h2 style="margin-top:18px">3 · Rubric score</h2><div id="rubric"></div><div class="score" id="total"></div></div>
 </div>
-<footer>Built with vanilla JS · Part of <a href="https://github.com/avi-dotnet">github.com/avi-dotnet</a></footer></div>
+<footer>Built with vanilla JS · Part of <a href="https://github.com/avi-dotnet">github.com/avi-dotnet</a><br>More by Abhishek Rana: <a href="https://avi-dotnet.github.io/">Portfolio</a> · <a href="https://avi-dotnet.github.io/api-health-dashboard/">API Health Dashboard</a> · <a href="https://avi-dotnet.github.io/dotnet-interview-prep/">.NET Interview Prep</a> · <a href="https://avi-dotnet.github.io/smart-expense-tracker/">Smart Expense Tracker</a></footer></div>
 <script>
 function build(){const t=document.getElementById('task').value,r=document.getElementById('role').value.trim(),g=document.getElementById('goal').value.trim(),c=document.getElementById('cons').value.split('\n').map(s=>s.trim()).filter(Boolean),f=document.getElementById('fmt').value;
 let p=`You are a ${r||'helpful expert'}.\n\nTask (${t}): ${g}\n`;if(c.length)p+=`\nConstraints:\n`+c.map(x=>`- ${x}`).join('\n');p+=`\n\nOutput format: ${f}.\nBe precise, avoid filler, and flag any assumption you make.`;

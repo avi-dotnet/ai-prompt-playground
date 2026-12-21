@@ -3,6 +3,7 @@
 An interactive web app for building structured LLM prompts and scoring them with an evaluation rubric — demonstrating prompt-engineering and LLM-QA practice.
 
 **Live demo:** https://avi-dotnet.github.io/ai-prompt-playground/
+**Cloudflare mirror:** https://ai-prompt-playground.pages.dev/
 
 ## Features
 - Structured prompt builder (role, task, goal, constraints, output format)
